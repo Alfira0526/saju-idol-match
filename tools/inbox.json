@@ -26102,5 +26102,18 @@
     "firstAt": "2026-11-22T09:20:13.752Z",
     "lastAt": "2026-11-22T09:20:13.752Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:xinxino|82major",
+    "name": "xinxino",
+    "group": "82major",
+    "cat": "K-idol",
+    "gender": "M",
+    "dob": "20061212",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-11-23T09:30:46.573Z",
+    "lastAt": "2026-11-23T09:30:46.573Z",
+    "status": "pending"
   }
 ]
