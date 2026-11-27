@@ -26115,5 +26115,18 @@
     "firstAt": "2026-11-23T09:30:46.573Z",
     "lastAt": "2026-11-23T09:30:46.573Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:テミン|shinee",
+    "name": "テミン",
+    "group": "shinee",
+    "cat": "K-idol",
+    "gender": "M",
+    "dob": "19930718",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-11-27T06:12:14.528Z",
+    "lastAt": "2026-11-27T06:12:14.528Z",
+    "status": "pending"
   }
 ]
