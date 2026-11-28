@@ -1693,5 +1693,23 @@
     "firstAt": "2026-11-03T11:28:12.003Z",
     "lastAt": "2026-11-03T11:28:12.003Z",
     "status": "pending"
+  },
+  {
+    "key": "er:선우|enhypen",
+    "name": "선우",
+    "group": "ENHYPEN",
+    "fields": {
+      "생년월일": 1
+    },
+    "suggests": [
+      "20030624"
+    ],
+    "notes": [
+      "나무위키"
+    ],
+    "count": 1,
+    "firstAt": "2026-11-28T09:55:01.972Z",
+    "lastAt": "2026-11-28T09:55:01.972Z",
+    "status": "pending"
   }
 ]
