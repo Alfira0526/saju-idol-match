@@ -1711,5 +1711,19 @@
     "firstAt": "2026-11-28T09:55:01.972Z",
     "lastAt": "2026-11-28T09:55:01.972Z",
     "status": "pending"
+  },
+  {
+    "key": "er:자이샤오원|r1se",
+    "name": "자이샤오원",
+    "group": "R1SE",
+    "fields": {
+      "생년월일": 1
+    },
+    "suggests": [],
+    "notes": [],
+    "count": 1,
+    "firstAt": "2026-11-29T17:50:21.497Z",
+    "lastAt": "2026-11-29T17:50:21.497Z",
+    "status": "pending"
   }
 ]
