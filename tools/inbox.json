@@ -26193,5 +26193,18 @@
     "firstAt": "2026-12-05T05:46:39.278Z",
     "lastAt": "2026-12-05T05:46:39.278Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:이마크|soloists",
+    "name": "이마크",
+    "group": "Soloists",
+    "cat": "K-idol",
+    "gender": "M",
+    "dob": "19990802",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-12-07T15:26:30.090Z",
+    "lastAt": "2026-12-07T15:26:30.090Z",
+    "status": "pending"
   }
 ]
