@@ -26232,5 +26232,18 @@
     "firstAt": "2026-12-09T00:53:08.539Z",
     "lastAt": "2026-12-09T00:53:08.539Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:南艺俊|plave",
+    "name": "南艺俊",
+    "group": "plave",
+    "cat": "K-idol",
+    "gender": "M",
+    "dob": "20010912",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-12-09T08:58:46.037Z",
+    "lastAt": "2026-12-09T08:58:46.037Z",
+    "status": "pending"
   }
 ]
