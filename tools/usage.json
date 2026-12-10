@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-18T00:30:49.856Z",
+  "updatedAt": "2026-12-10T16:50:18.551Z",
   "metric": "unique-users-per-day (UTC)",
   "events": [
     "match",
@@ -49,12 +49,15 @@
     },
     "2026-10-16": {
       "match": 1
+    },
+    "2026-12-10": {
+      "profile": 1
     }
   },
   "totals": {
     "match": 10,
     "pair": 3,
-    "profile": 2,
+    "profile": 3,
     "share": 3,
     "suggest": 1,
     "tri": 1
