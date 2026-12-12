@@ -26271,5 +26271,18 @@
     "firstAt": "2026-12-10T08:50:51.614Z",
     "lastAt": "2026-12-10T08:50:51.614Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:로렌스|n.ssign",
+    "name": "로렌스",
+    "group": "n.SSign",
+    "cat": "K-idol",
+    "gender": "M",
+    "dob": "20031107",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-12-12T18:50:59.246Z",
+    "lastAt": "2026-12-12T18:50:59.246Z",
+    "status": "pending"
   }
 ]
