@@ -26284,5 +26284,18 @@
     "firstAt": "2026-12-12T18:50:59.246Z",
     "lastAt": "2026-12-12T18:50:59.246Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:윤채원|클라씨",
+    "name": "윤채원",
+    "group": "클라씨",
+    "cat": "K-idol",
+    "gender": "F",
+    "dob": "",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-12-14T07:20:22.324Z",
+    "lastAt": "2026-12-14T07:20:22.324Z",
+    "status": "pending"
   }
 ]
