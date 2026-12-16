@@ -26310,5 +26310,18 @@
     "firstAt": "2026-12-14T17:18:53.335Z",
     "lastAt": "2026-12-14T17:18:53.335Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:강이안|oftheblue",
+    "name": "강이안",
+    "group": "oftheblue",
+    "cat": "US-actor",
+    "gender": "M",
+    "dob": "20110616",
+    "note": "JYP소속이고 제 최애아이돌!",
+    "count": 1,
+    "firstAt": "2026-12-16T15:41:15.164Z",
+    "lastAt": "2026-12-16T15:41:15.164Z",
+    "status": "pending"
   }
 ]
