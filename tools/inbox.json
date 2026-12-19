@@ -26336,5 +26336,18 @@
     "firstAt": "2026-12-17T12:31:57.519Z",
     "lastAt": "2026-12-17T12:31:57.519Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:한로로|솔로",
+    "name": "한로로",
+    "group": "솔로",
+    "cat": "K-idol",
+    "gender": "F",
+    "dob": "20001111",
+    "note": "authentic",
+    "count": 1,
+    "firstAt": "2026-12-19T14:22:04.684Z",
+    "lastAt": "2026-12-19T14:22:04.684Z",
+    "status": "pending"
   }
 ]
