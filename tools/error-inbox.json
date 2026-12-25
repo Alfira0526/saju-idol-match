@@ -1725,5 +1725,19 @@
     "firstAt": "2026-11-29T17:50:21.497Z",
     "lastAt": "2026-11-29T17:50:21.497Z",
     "status": "pending"
+  },
+  {
+    "key": "er:김수현|배우",
+    "name": "김수현",
+    "group": "배우",
+    "fields": {
+      "기타": 1
+    },
+    "suggests": [],
+    "notes": [],
+    "count": 1,
+    "firstAt": "2026-12-25T10:12:25.961Z",
+    "lastAt": "2026-12-25T10:12:25.961Z",
+    "status": "pending"
   }
 ]
