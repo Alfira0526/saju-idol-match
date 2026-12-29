@@ -26362,5 +26362,18 @@
     "firstAt": "2026-12-19T17:04:57.401Z",
     "lastAt": "2026-12-19T17:04:57.401Z",
     "status": "pending"
+  },
+  {
+    "key": "sg:가을|ateez",
+    "name": "가을",
+    "group": "ATEEZ",
+    "cat": "K-idol",
+    "gender": "M",
+    "dob": "20021124",
+    "note": "",
+    "count": 1,
+    "firstAt": "2026-12-29T10:47:13.244Z",
+    "lastAt": "2026-12-29T10:47:13.244Z",
+    "status": "pending"
   }
 ]
