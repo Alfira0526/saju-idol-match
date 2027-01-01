@@ -1739,5 +1739,23 @@
     "firstAt": "2026-12-25T10:12:25.961Z",
     "lastAt": "2026-12-25T10:12:25.961Z",
     "status": "pending"
+  },
+  {
+    "key": "er:준호|2pm",
+    "name": "준호",
+    "group": "2PM",
+    "fields": {
+      "활동명": 1
+    },
+    "suggests": [
+      "이준호"
+    ],
+    "notes": [
+      "官方資料"
+    ],
+    "count": 1,
+    "firstAt": "2027-01-01T12:06:00.216Z",
+    "lastAt": "2027-01-01T12:06:00.216Z",
+    "status": "pending"
   }
 ]
